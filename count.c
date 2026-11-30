@@ -4,7 +4,7 @@ int main() {
     int bl = 0, tb = 0, nl = 0;
     char ch;
 
-    printf("Enter text: ");
+    printf("Enter text(press Ctrl+D to end input): ");
 
     while ((ch = getchar()) != EOF) {
         if (ch == ' ') {
