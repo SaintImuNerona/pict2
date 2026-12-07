@@ -34,6 +34,9 @@ int main() {
     nums[hc] = min;
     nums[lc] = max;
 
+    printf("Largest: %d & Smallest: %d\n", max, min);
+
+    printf("\nModified array = ");
     for (i = 0; i < n; i++) {
         printf("%d ", nums[i]);
     }
