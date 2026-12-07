@@ -1,9 +1,6 @@
 #include <stdio.h>
 
 int main() {
-    // int a[10][10], b[10][10];
-
-
     int r, c, i, j;
 
     printf("Enter number of rows & columns: ");
@@ -80,13 +77,14 @@ int main() {
     for (i = 0; i < r; i++) {
         for (j = 0; j < c; j++) {
             pro[i][j] = 0;
-            for (int k = 0; k < r; k++) {
-                pro[i][j] += a[i][k] + b[k][j];
+            for (int k = 0; k < c; k++) {
+                pro[i][j] += a[i][k] *b[k][j];
             }
         }
     }
     printf("\n");
 
+    printf("Product of matrix A & B: \n");
     for (i = 0; i < r; i++) {
         for (j = 0; j < c; j++) {
             printf("%d ", pro[i][j]);
@@ -94,6 +92,5 @@ int main() {
         printf("\n");
     }
     printf("\n");
-
 
 }
